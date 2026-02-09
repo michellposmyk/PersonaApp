@@ -1,0 +1,5 @@
+Adam;Dae;dssa
+Jan;Nowak;taka pala
+Konrad;Posmyk;kierownik
+Danuta;Gees;sprzedawca
+Jan;Kowalski;taki robol
